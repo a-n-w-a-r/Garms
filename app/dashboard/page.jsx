@@ -37,7 +37,7 @@ const DashboardPage = () => {
                 className="mt-4 bg-red-600 hover:bg-red-700 text-white py-2 px-4 rounded"
                 onClick={async () => {
                     await supabase.auth.signOut()
-                    router.push("/authentication")
+                    router.push("/authentication/login")
                 }}
                 >
                     Sign Out
